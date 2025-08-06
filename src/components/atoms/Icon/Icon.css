@@ -1,0 +1,70 @@
+.icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* Sizes */
+.icon--small {
+  font-size: 1rem;
+  width: 1rem;
+  height: 1rem;
+}
+
+.icon--medium {
+  font-size: 1.25rem;
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.icon--large {
+  font-size: 1.75rem;
+  width: 1.75rem;
+  height: 1.75rem;
+}
+
+.icon--xl {
+  font-size: 2.5rem;
+  width: 2.5rem;
+  height: 2.5rem;
+}
+
+.icon--xxl {
+  font-size: 3.5rem;
+  width: 3.5rem;
+  height: 3.5rem;
+}
+
+/* Colors */
+.icon--default {
+  color: #333;
+}
+
+.icon--primary {
+  color: #20B2AA;
+}
+
+.icon--secondary {
+  color: #666;
+}
+
+.icon--white {
+  color: white;
+}
+
+.icon--success {
+  color: #10b981;
+}
+
+.icon--warning {
+  color: #f59e0b;
+}
+
+.icon--danger {
+  color: #ef4444;
+}
+
+.icon--muted {
+  color: #9ca3af;
+}

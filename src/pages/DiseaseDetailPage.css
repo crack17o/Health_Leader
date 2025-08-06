@@ -1,0 +1,171 @@
+.disease-detail-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.disease-detail-page__header {
+  margin-bottom: 2rem;
+}
+
+.disease-detail-page__hero {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 3rem;
+  padding: 2rem;
+  background: linear-gradient(135deg, #f0fdfc 0%, #ffffff 100%);
+  border-radius: 12px;
+  border: 2px solid #20B2AA;
+}
+
+.disease-detail-page__hero-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 5rem;
+  height: 5rem;
+  background-color: white;
+  border-radius: 50%;
+  border: 3px solid #20B2AA;
+  flex-shrink: 0;
+}
+
+.disease-detail-page__hero-content {
+  flex: 1;
+}
+
+.disease-detail-page__title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #333;
+  margin: 0 0 0.5rem 0;
+}
+
+.disease-detail-page__category {
+  display: inline-block;
+  background-color: #20B2AA;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 16px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.disease-detail-page__description {
+  font-size: 1.125rem;
+  color: #666;
+  line-height: 1.6;
+  margin: 1rem 0 0 0;
+}
+
+.disease-detail-page__meta {
+  margin-bottom: 3rem;
+}
+
+.disease-detail-page__meta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+}
+
+.disease-detail-page__meta-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.disease-detail-page__meta-item h4 {
+  margin: 0 0 0.25rem 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.disease-detail-page__meta-item p {
+  margin: 0;
+  color: #666;
+  font-size: 0.875rem;
+}
+
+.disease-detail-page__content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.disease-detail-page__section-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #f0fdfc;
+}
+
+.disease-detail-page__section-header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.disease-detail-page__list {
+  margin: 0;
+  padding-left: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.disease-detail-page__list li {
+  color: #666;
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+.disease-detail-page__error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 400px;
+  gap: 1.5rem;
+}
+
+.disease-detail-page__error h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+}
+
+.disease-detail-page__error p {
+  color: #666;
+  font-size: 1.125rem;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .disease-detail-page__hero {
+    flex-direction: column;
+    text-align: center;
+    gap: 1.5rem;
+  }
+  
+  .disease-detail-page__title {
+    font-size: 2rem;
+  }
+  
+  .disease-detail-page__meta-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .disease-detail-page__section-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+}

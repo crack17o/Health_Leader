@@ -1,0 +1,75 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border: none;
+  border-radius: 8px;
+  font-family: inherit;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-decoration: none;
+}
+
+.button:focus {
+  outline: 2px solid #20B2AA;
+  outline-offset: 2px;
+}
+
+/* Variants */
+.button--primary {
+  background-color: #20B2AA;
+  color: white;
+}
+
+.button--primary:hover:not(.button--disabled) {
+  background-color: #1a9a93;
+  transform: translateY(-1px);
+}
+
+.button--secondary {
+  background-color: white;
+  color: #20B2AA;
+  border: 2px solid #20B2AA;
+}
+
+.button--secondary:hover:not(.button--disabled) {
+  background-color: #f0fdfc;
+}
+
+.button--ghost {
+  background-color: transparent;
+  color: #333;
+}
+
+.button--ghost:hover:not(.button--disabled) {
+  background-color: #f8f9fa;
+}
+
+/* Sizes */
+.button--small {
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+}
+
+.button--medium {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+}
+
+.button--large {
+  padding: 1rem 2rem;
+  font-size: 1.125rem;
+}
+
+/* States */
+.button--disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.button__icon {
+  display: flex;
+  align-items: center;
+}
